@@ -28,12 +28,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-  <img src="profile/cards/stats-light.svg" alt="Git stats: 128 commits, 6 pull requests, 4 issues, 12 stars, 8 repositories. Sample data." width="49%">
+  <img src="profile/cards/stats-light.svg" alt="Git stats: 32 commits, 0 pull requests, 0 issues, 0 stars, 3 repositories." width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/languages-light.svg">
-  <img src="profile/cards/languages-light.svg" alt="Language sizes as a 10x10 grid of 1% squares: TypeScript 34%, Python 27%, JavaScript 20%, HTML 9%, CSS 6%, Other 4%. Sample data." width="49%">
+  <img src="profile/cards/languages-light.svg" alt="Language sizes as a 10x10 grid of 1% squares: HTML 70%, JavaScript 29%, CSS 1%, Shell 0%, Batchfile 0%." width="49%">
 </picture>
 </p>
 
@@ -41,7 +41,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-  <img src="profile/cards/streak-light.svg" alt="Contribution calendar, Dec 21, 2025 - Dec 21, 2026: 1,208 total contributions. Current streak: 5 days (Dec 17, 2026 - Dec 21, 2026). Longest streak: 21 days (Aug 12, 2026 - Sep 1, 2026). Sample data." width="100%">
+  <img src="profile/cards/streak-light.svg" alt="Contribution calendar, Dec 21, 2025 - Dec 21, 2026: 34 total contributions. Current streak: 0 days. Longest streak: 2 days (Nov 5, 2026 - Nov 6, 2026)." width="100%">
 </picture>
 </p>
 
