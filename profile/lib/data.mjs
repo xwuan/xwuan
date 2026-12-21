@@ -270,13 +270,17 @@ export function allocateLanguageCells(languages, maxRows = 6) {
     .sort((a, b) => b.frac - a.frac || a.i - b.i);
   for (let k = 0; k < order.length && remaining > 0; k++, remaining--) floors[order[k].i] += 1;
 
-  const entries = grouped.map((lang, i) => ({
-    name: lang.name,
-    size: lang.size,
-    percent: exact[i],
-    cells: floors[i],
-    colorIndex: i % 6,
-  }));
+  // Languages that round down to zero whole squares are left out of the
+  // legend; keeping only visible entries also keeps the colour order compact.
+  const entries = grouped
+    .map((lang, i) => ({
+      name: lang.name,
+      size: lang.size,
+      percent: exact[i],
+      cells: floors[i],
+    }))
+    .filter((entry) => entry.cells > 0)
+    .map((entry, i) => ({ ...entry, colorIndex: i % 6 }));
   const cells = [];
   for (const entry of entries) {
     for (let k = 0; k < entry.cells; k++) cells.push(entry.colorIndex);
