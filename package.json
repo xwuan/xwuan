@@ -1,0 +1,23 @@
+{
+  "name": "xwuan-profile-cards",
+  "version": "1.0.0",
+  "private": true,
+  "description": "xwuan's GitHub profile README, drawn as a stack of CSS-animated SVG cards.",
+  "type": "module",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "validate": "node profile/validate.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs && node profile/validate.mjs",
+    "preview": "node profile/preview-server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "0.9.12",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

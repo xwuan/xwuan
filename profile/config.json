@@ -1,0 +1,83 @@
+{
+  "username": "xwuan",
+  "name": "XWUAN",
+  "role": "Network architect & DNS privacy shield builder",
+  "location": "Vietnam (UTC+7)",
+  "photo": "assets/avatar.png",
+  "about": [
+    {
+      "message": "build: animated SVG profile cards for xwuan",
+      "date": "today"
+    },
+    {
+      "message": "learn: AI agent skills & harness design",
+      "date": "this week"
+    },
+    {
+      "message": "ship: Xwuan-Tweaks modules & config hub",
+      "date": "last month"
+    },
+    {
+      "message": "init: joined GitHub as xwuan",
+      "date": "2025"
+    }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Swift", "icon": "swift" },
+    { "name": "Bash", "icon": "gnubash" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "Apple", "icon": "apple" },
+    { "name": "Cloudflare", "icon": "cloudflare" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Nginx", "icon": "nginx" },
+    { "name": "Pi-hole", "icon": "pihole" },
+    { "name": "AdGuard", "icon": "adguard" },
+    { "name": "WireGuard", "icon": "wireguard" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "Xwuan-DNS",
+      "url": "https://github.com/xwuan/Xwuan-DNS",
+      "description": "DNS rulesets, ad-shielding filters and encrypted DoH/DoT profiles for iOS and network gateways.",
+      "language": "DNS",
+      "tags": ["DoH/DoT", "Ad-blocking", "iOS"]
+    },
+    {
+      "name": "xwuan.github.io",
+      "url": "https://github.com/xwuan/xwuan.github.io",
+      "description": "Personal cyber sanctuary and minimal portfolio, powered by GitHub Pages.",
+      "language": "HTML",
+      "tags": ["Portfolio", "GitHub Pages", "JavaScript"]
+    },
+    {
+      "name": "Profile Cards",
+      "url": "https://github.com/xwuan/xwuan",
+      "description": "My GitHub profile as a stack of animated SVG cards, rendered from live data.",
+      "language": "JavaScript",
+      "tags": ["Node.js", "SVG", "GitHub Actions"]
+    },
+    {
+      "name": "RemotePC",
+      "url": "https://github.com/Xwuan19/RemotePC",
+      "description": "Lightweight, secure remote host control and telemetry utility built in Python.",
+      "language": "Python",
+      "tags": ["Telegram", "Telemetry", "Windows"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/xwuan", "icon": "github" },
+    { "label": "Website", "url": "https://xwuan.github.io", "icon": "globe" },
+    { "label": "Twin node", "url": "https://github.com/Xwuan19", "icon": "terminal" },
+    { "label": "Email", "url": "mailto:237467494+xwuan@users.noreply.github.com", "icon": "mail" }
+  ],
+  "footer": {
+    "command": "git push origin main",
+    "message": "Everything up-to-date"
+  }
+}
