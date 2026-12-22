@@ -28,7 +28,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg">
-  <img src="profile/cards/stats-light.svg" alt="Git stats: 32 commits, 0 pull requests, 0 issues, 0 stars, 3 repositories." width="49%">
+  <img src="profile/cards/stats-light.svg" alt="Git stats: 35 commits, 0 pull requests, 0 issues, 0 stars, 3 repositories." width="49%">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
@@ -41,7 +41,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/streak-light.svg">
-  <img src="profile/cards/streak-light.svg" alt="Contribution calendar, Dec 21, 2025 - Dec 21, 2026: 34 total contributions. Current streak: 0 days. Longest streak: 2 days (Nov 5, 2026 - Nov 6, 2026)." width="100%">
+  <img src="profile/cards/streak-light.svg" alt="Contribution calendar, Dec 21, 2025 - Dec 22, 2026: 37 total contributions. Current streak: 1 day (Dec 22, 2026 - Dec 22, 2026). Longest streak: 2 days (Nov 5, 2026 - Nov 6, 2026)." width="100%">
 </picture>
 </p>
 
